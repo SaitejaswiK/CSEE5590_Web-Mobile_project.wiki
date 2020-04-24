@@ -112,6 +112,8 @@ https://github.com/SaitejaswiK/CSEE5590_Web-Mobile_project
 
 _**Improvement from the increment-1 stage**_
 
+We have worked on investigating the Better Doctor API for displaying the Doctors.
+
 We have created a nav bar for all the features we are thinking to implement:
 
 ![](https://github.com/SaitejaswiK/CSEE5590_Web-Mobile_project/blob/master/Project_increment_2/Documentation/Output_4.PNG)
